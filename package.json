@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --hostname 0.0.0.0 --port ${ENTER_DEV_PORT:-8080}",
-    "build": "ENTER_SITE_ENV=${ENTER_SITE_ENV:-preview} node enter/build.mjs",
+    "build": "next build",
     "build:prod": "ENTER_SITE_ENV=${ENTER_SITE_ENV:-production} node enter/build.mjs",
     "build:static": "ENTER_SITE_ENV=${ENTER_SITE_ENV:-preview} node enter/build.mjs --mode=static",
     "build:server": "ENTER_SITE_ENV=${ENTER_SITE_ENV:-preview} node enter/build.mjs --mode=server",
