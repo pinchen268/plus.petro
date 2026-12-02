@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "deployment": "static",
+  "visibility": "public",
+  "seo": true,
+  "reason": "Public Google Ads landing page and local business site for a lubricant distributor. All business information is fixed, so every page is prerendered at build time.",
+  "routes": [
+    {
+      "path": "/",
+      "rendering": "ssg",
+      "seo": true,
+      "access": "public",
+      "freshness": { "mode": "build" },
+      "reason": "Single public landing page with service information, brand list and contact details; prerendered for search engines and a fast first paint."
+    }
+  ]
+}

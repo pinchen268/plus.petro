@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "site": {
+    "name": "燁臻礦油行",
+    "default_title": "燁臻礦油行｜台中潤滑油配送・各大品牌詢價・中部免運速達",
+    "title_template": "%s｜燁臻礦油行",
+    "description": "燁臻礦油行位於台中，提供工業用油、引擎機油、液壓油與切削油等各大品牌潤滑油諮詢與報價，大中部地區免運速達。來電 0928-999-215 或加 LINE 詢價。",
+    "default_social_image": "/og.jpg",
+    "default_social_image_size": {
+      "width": 1200,
+      "height": 630
+    },
+    "logo": "/favicon.ico"
+  },
+  "indexing": "index",
+  "ai": {
+    "search": true,
+    "ai_input": true,
+    "ai_train": false,
+    "llms_txt": false
+  },
+  "route_overrides": {}
+}

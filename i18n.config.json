@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fallbackLng": "zh-Hant",
+  "defaultLocaleAtRoot": true,
+  "languages": [
+    {
+      "code": "zh-Hant",
+      "label": "繁體中文",
+      "detect": ["zh-TW", "zh-Hant", "zh"],
+      "dir": "ltr"
+    }
+  ]
+}
